@@ -1,0 +1,796 @@
+/* =========================
+   CONFIGURACIÓN GENERAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #253746;
+    background: #ffffff;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    width: 100%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo,
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-size: 25px;
+    font-weight: bold;
+    color: #263746;
+}
+
+.logo i,
+.footer-logo i {
+    color: #1da89b;
+    font-size: 30px;
+}
+
+.logo span span,
+.footer-logo span span {
+    color: #1da89b;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #334957;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #1da89b;
+}
+
+.btn-turno {
+    background: #1da89b;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-turno:hover {
+    background: #16877d;
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 650px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(20, 50, 65, 0.90),
+            rgba(20, 50, 65, 0.45)
+        ),
+        url("img/clinica.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    max-width: 1200px;
+    width: 100%;
+    margin: auto;
+    padding: 50px 25px;
+    color: white;
+}
+
+.small-title,
+.section-label {
+    color: #1da89b;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 62px;
+    max-width: 700px;
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #38c9ba;
+}
+
+.hero p {
+    max-width: 650px;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-secondary {
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: #1da89b;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #16877d;
+}
+
+.btn-secondary {
+    border: 2px solid white;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: white;
+    color: #253746;
+}
+
+
+/* =========================
+   SOBRE NOSOTROS
+========================= */
+
+.about {
+    max-width: 1200px;
+    margin: auto;
+    padding: 100px 25px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.about-content h2,
+.team-content h2,
+.location-info h2,
+.contact-content h2 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 15px 0 25px;
+}
+
+.about-content h2 span,
+.team-content h2 span,
+.location-info h2 span,
+.contact-content h2 span,
+.section-header h2 span {
+    color: #1da89b;
+}
+
+.about-content > p {
+    color: #667780;
+    margin-bottom: 15px;
+}
+
+.about-features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.about-features div {
+    background: #f3faf9;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.about-features i {
+    font-size: 25px;
+    color: #1da89b;
+    margin-bottom: 10px;
+}
+
+.about-features strong {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.about-features p {
+    font-size: 13px;
+    color: #71818a;
+}
+
+
+/* =========================
+   SERVICIOS
+========================= */
+
+.services {
+    background: #f5faf9;
+    padding: 100px 25px;
+}
+
+.section-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 55px;
+}
+
+.section-header h2 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.section-header p {
+    color: #71818a;
+}
+
+.services-grid {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.10);
+}
+
+.service-icon {
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #e3f6f3;
+    color: #1da89b;
+
+    border-radius: 15px;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    color: #71818a;
+    margin-bottom: 20px;
+}
+
+.service-card a {
+    color: #1da89b;
+    font-weight: bold;
+}
+
+.service-card a i {
+    margin-left: 5px;
+}
+
+
+/* =========================
+   EQUIPO
+========================= */
+
+.team {
+    max-width: 1200px;
+    margin: auto;
+    padding: 100px 25px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.team-image img {
+    height: 480px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.team-content > p {
+    color: #71818a;
+    margin-bottom: 25px;
+}
+
+.team-content ul {
+    list-style: none;
+}
+
+.team-content li {
+    margin: 15px 0;
+    font-weight: 600;
+}
+
+.team-content li i {
+    color: #1da89b;
+    margin-right: 10px;
+}
+
+
+/* =========================
+   GALERÍA
+========================= */
+
+.gallery {
+    background: #f5faf9;
+    padding: 100px 25px;
+}
+
+.gallery-grid {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 15px;
+
+    transition: 0.3s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.03);
+}
+
+
+/* =========================
+   AUDIO
+========================= */
+
+.audio-section {
+    padding: 80px 25px;
+}
+
+.audio-container {
+    max-width: 1000px;
+    margin: auto;
+
+    background: #eef9f7;
+    border-radius: 20px;
+    padding: 45px;
+
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.audio-icon {
+    min-width: 75px;
+    height: 75px;
+
+    background: #1da89b;
+    color: white;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 25px;
+}
+
+.audio-container h2 {
+    margin: 10px 0;
+}
+
+.audio-container p {
+    color: #71818a;
+    margin-bottom: 20px;
+}
+
+audio {
+    width: 100%;
+}
+
+
+/* =========================
+   VIDEO
+========================= */
+
+.video-section {
+    padding: 80px 25px;
+    background: #f5faf9;
+}
+
+.video-container {
+    max-width: 950px;
+    margin: auto;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.video-container video {
+    width: 100%;
+    display: block;
+}
+
+
+/* =========================
+   UBICACIÓN
+========================= */
+
+.location {
+    max-width: 1200px;
+    margin: auto;
+    padding: 100px 25px;
+
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.location-info > p {
+    color: #71818a;
+    margin-bottom: 30px;
+}
+
+.contact-item {
+    display: flex;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.contact-item i {
+    color: #1da89b;
+    font-size: 23px;
+    margin-top: 5px;
+}
+
+.contact-item p {
+    color: #71818a;
+}
+
+.map {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+
+/* =========================
+   CONTACTO
+========================= */
+
+.contact {
+    background:
+        linear-gradient(
+            rgba(21, 57, 72, 0.94),
+            rgba(21, 57, 72, 0.94)
+        ),
+        url("img/clinica.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    padding: 100px 25px;
+    color: white;
+}
+
+.contact-content {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+.contact-content h2 {
+    color: white;
+}
+
+.contact-content p {
+    color: #d1dcdf;
+    margin-bottom: 35px;
+}
+
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.contact-button {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 18px 25px;
+    min-width: 280px;
+
+    border-radius: 12px;
+
+    color: white;
+    text-align: left;
+
+    transition: 0.3s;
+}
+
+.contact-button i {
+    font-size: 30px;
+}
+
+.contact-button strong {
+    display: block;
+}
+
+.contact-button small {
+    color: #d6e0e2;
+}
+
+.whatsapp {
+    background: #1da89b;
+}
+
+.email {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.contact-button:hover {
+    transform: translateY(-5px);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background: #162a35;
+    color: white;
+
+    padding: 30px 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+.footer-logo {
+    color: white;
+}
+
+footer p {
+    color: #aebbc0;
+    font-size: 14px;
+}
+
+.social {
+    display: flex;
+    gap: 15px;
+}
+
+.social a {
+    color: white;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.social a:hover {
+    color: #1da89b;
+}
+
+
+/* =========================
+   WHATSAPP FLOTANTE
+========================= */
+
+.whatsapp-float {
+    position: fixed;
+
+    right: 25px;
+    bottom: 25px;
+
+    width: 60px;
+    height: 60px;
+
+    background: #25d366;
+    color: white;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 30px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+
+    z-index: 999;
+
+    transition: 0.3s;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .about,
+    .team,
+    .location {
+        grid-template-columns: 1fr;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-features {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 15px;
+    }
+
+    .btn-turno {
+        display: none;
+    }
+
+    .hero {
+        min-height: 600px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-header h2,
+    .about-content h2,
+    .team-content h2,
+    .location-info h2,
+    .contact-content h2 {
+        font-size: 32px;
+    }
+
+    .audio-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .contact-button {
+        width: 100%;
+        min-width: auto;
+    }
+
+}
